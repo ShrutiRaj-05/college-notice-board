@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edit Notice</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <header>✏ Edit Notice</header>
+
+    <div class="container">
+      <form method="POST">
+        <label for="title">Notice Title</label>
+        <input type="text" id="title" name="title" placeholder="Enter notice title" value="{{ notice[1] }}" required />
+        <label for="description">Description</label>
+        <textarea id="description" name="description" placeholder="Enter notice description" required>{{ notice[2] }}</textarea>
+        <button type="submit">💾 Update Notice</button>
+      </form>
+    </div>
+  </body>
+</html>
